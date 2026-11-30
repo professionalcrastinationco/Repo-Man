@@ -6287,5 +6287,25 @@
       "WebSockets",
       "CLI"
     ]
+  },
+  "melnkakis/openchaos": {
+    "name": "melnkakis/openchaos",
+    "url": "https://github.com/melnkakis/openchaos",
+    "stars": 948,
+    "language": "JavaScript",
+    "starred_date": "2026-11-30",
+    "main_category": "Developer Tools",
+    "subcategory": "Dev Methodology",
+    "summary": "OpenChaos is a self-evolving open source web project governed entirely by community voting on GitHub pull requests. Each week, the pull request with the highest net reaction score is automatically merged and deployed to production, allowing the internet to collaboratively guide its development.",
+    "use_cases": [
+      "Participating in community-driven, democratic open source development experiments",
+      "Submitting creative features, interactive tools, or design tweaks to a crowdsourced website",
+      "Studying autonomous repository governance and automated merge workflows"
+    ],
+    "tech_stack": [
+      "JavaScript",
+      "GitHub Actions",
+      "Vercel"
+    ]
   }
 }

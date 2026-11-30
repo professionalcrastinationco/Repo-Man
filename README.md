@@ -2,7 +2,7 @@
 
 > Automatically categorized and summarized repos I've starred. Updated daily.
 
-**Total Repos:** 322 | **Last Updated:** 2026-10-07
+**Total Repos:** 323 | **Last Updated:** 2026-11-30
 
 ---
 
@@ -82,7 +82,7 @@
    * [BMAD-METHOD](#bmad-code-orgbmad-method) (Implementing a structured)
    * [toon](#toon-formattoon) (Optimizing structured data)
    * [agents.md](#agentsmdagentsmd) (Standardizing project context)
-   * *...and 34 more*
+   * *...and 35 more*
 
 * **Home Automation**
    * [awesome-home-assistant](#frenckawesome-home-assistant) (Discovering community-developed add-ons,)
@@ -3552,6 +3552,19 @@ cc-sessions provides an opinionated framework for structuring and managing produ
 - Tracking session history and maintaining context across multi-step development problems
 - Implementing reproducible and efficient workflows for AI-assisted code generation
 - Managing environment state for structured development sessions
+
+---
+
+### [melnkakis/openchaos](https://github.com/melnkakis/openchaos)
+
+⭐ 948 | 🔤 JavaScript, GitHub Actions, Vercel | 📅 2026-11-30
+
+OpenChaos is a self-evolving open source web project governed entirely by community voting on GitHub pull requests. Each week, the pull request with the highest net reaction score is automatically merged and deployed to production, allowing the internet to collaboratively guide its development.
+
+**Use Cases:**
+- Participating in community-driven, democratic open source development experiments
+- Submitting creative features, interactive tools, or design tweaks to a crowdsourced website
+- Studying autonomous repository governance and automated merge workflows
 
 ---
 
