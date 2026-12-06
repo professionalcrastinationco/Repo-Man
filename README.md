@@ -2,7 +2,7 @@
 
 > Automatically categorized and summarized repos I've starred. Updated daily.
 
-**Total Repos:** 323 | **Last Updated:** 2026-11-30
+**Total Repos:** 324 | **Last Updated:** 2026-12-06
 
 ---
 
@@ -19,7 +19,7 @@
    * [clawdbot](#clawdbotclawdbot) (Deploying a unified)
    * [OpenManus](#foundationagentsopenmanus) (Developing and iterating)
    * [mem0](#mem0aimem0) (Implementing long-term, persistent)
-   * *...and 131 more*
+   * *...and 132 more*
 
 * **AI Infrastructure**
    * [ollama](#ollamaollama) (Running various LLMs)
@@ -1204,6 +1204,19 @@ Skill Seeker automates the transformation of external knowledge sources—includ
 - Parse GitHub repositories using AST analysis to provide LLMs with context on code structure and functionality.
 - Generate training context for LLMs from unstructured PDF documents using integrated OCR capabilities.
 - Build and maintain a context knowledge base for a specialized AI assistant with built-in conflict detection.
+
+---
+
+### [anymorph-ai/morph-code](https://github.com/anymorph-ai/morph-code)
+
+⭐ 4,051 | 🔤 Swift, SwiftUI, Go | 📅 2026-12-06
+
+Morph Code is a native macOS coding agent studio built with SwiftUI and powered by a pure-Go daemon instead of Electron. It provides built-in live web preview, Git worktree isolation, and an interactive PTY terminal for executing multi-agent coding tasks. Use it as a lightweight, performant desktop workspace for collaborating with Claude Code, OpenAI, DeepSeek, or local LLMs.
+
+**Use Cases:**
+- Running multi-file autonomous AI coding agent workflows on macOS with native system performance
+- Previewing web development edits in real time with an integrated live preview and PTY terminal
+- Managing isolated Git worktree environments across concurrent AI development branches
 
 ---
 

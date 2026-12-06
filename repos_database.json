@@ -6307,5 +6307,26 @@
       "GitHub Actions",
       "Vercel"
     ]
+  },
+  "anymorph-ai/morph-code": {
+    "name": "anymorph-ai/morph-code",
+    "url": "https://github.com/anymorph-ai/morph-code",
+    "stars": 4051,
+    "language": "Swift",
+    "starred_date": "2026-12-06",
+    "main_category": "AI Agents & Assistants",
+    "subcategory": "LLM Applications",
+    "summary": "Morph Code is a native macOS coding agent studio built with SwiftUI and powered by a pure-Go daemon instead of Electron. It provides built-in live web preview, Git worktree isolation, and an interactive PTY terminal for executing multi-agent coding tasks. Use it as a lightweight, performant desktop workspace for collaborating with Claude Code, OpenAI, DeepSeek, or local LLMs.",
+    "use_cases": [
+      "Running multi-file autonomous AI coding agent workflows on macOS with native system performance",
+      "Previewing web development edits in real time with an integrated live preview and PTY terminal",
+      "Managing isolated Git worktree environments across concurrent AI development branches"
+    ],
+    "tech_stack": [
+      "Swift",
+      "SwiftUI",
+      "Go",
+      "SQLite"
+    ]
   }
 }
