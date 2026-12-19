@@ -2,7 +2,7 @@
 
 > Automatically categorized and summarized repos I've starred. Updated daily.
 
-**Total Repos:** 324 | **Last Updated:** 2026-12-06
+**Total Repos:** 325 | **Last Updated:** 2026-12-19
 
 ---
 
@@ -45,7 +45,7 @@
    * [playwright-skill](#lackeyjbplaywright-skill) (Autonomous writing and)
    * [illustrator-scripts](#creoldillustrator-scripts) (Automating complex or)
    * [xyops](#pixlcorexyops) (Orchestrating complex operational)
-   * *...and 9 more*
+   * *...and 10 more*
 
 * **Data & Analytics**
    * [OpenBB](#openbq-orgopenbb) (Integrating standardized financial)
@@ -2624,6 +2624,19 @@ This Python package converts standard digital images (JPG and PNG) into stylized
 - Generating terminal-friendly ASCII art logos or profile images.
 - Integrating image previews directly into command-line interface applications.
 - Creating stylized, low-fidelity versions of photos for creative coding projects.
+
+---
+
+### [sandhani01/Font-Mimic](https://github.com/sandhani01/Font-Mimic)
+
+⭐ 49 | 🔤 Python, FastAPI, React | 📅 2026-12-19
+
+Font-Mimic extracts individual glyphs from uploaded handwriting grid images and uses them to render digital text into realistic handwritten pages. It features a Python extraction and rendering backend alongside a React web interface for adjusting layout parameters and exporting pages.
+
+**Use Cases:**
+- Generating realistic handwritten documents and notes from digital text
+- Digitizing personal handwriting into reusable glyph datasets
+- Exporting custom handwritten pages to PNG format with adjustable layout settings
 
 ---
 

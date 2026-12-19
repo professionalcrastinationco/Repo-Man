@@ -6328,5 +6328,26 @@
       "Go",
       "SQLite"
     ]
+  },
+  "sandhani01/Font-Mimic": {
+    "name": "sandhani01/Font-Mimic",
+    "url": "https://github.com/sandhani01/Font-Mimic",
+    "stars": 49,
+    "language": "Python",
+    "starred_date": "2026-12-19",
+    "main_category": "Automation",
+    "subcategory": "Creative Scripts",
+    "summary": "Font-Mimic extracts individual glyphs from uploaded handwriting grid images and uses them to render digital text into realistic handwritten pages. It features a Python extraction and rendering backend alongside a React web interface for adjusting layout parameters and exporting pages.",
+    "use_cases": [
+      "Generating realistic handwritten documents and notes from digital text",
+      "Digitizing personal handwriting into reusable glyph datasets",
+      "Exporting custom handwritten pages to PNG format with adjustable layout settings"
+    ],
+    "tech_stack": [
+      "Python",
+      "FastAPI",
+      "React",
+      "TypeScript"
+    ]
   }
 }
