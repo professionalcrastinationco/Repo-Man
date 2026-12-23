@@ -2,7 +2,7 @@
 
 > Automatically categorized and summarized repos I've starred. Updated daily.
 
-**Total Repos:** 325 | **Last Updated:** 2026-12-19
+**Total Repos:** 327 | **Last Updated:** 2026-12-23
 
 ---
 
@@ -19,7 +19,7 @@
    * [clawdbot](#clawdbotclawdbot) (Deploying a unified)
    * [OpenManus](#foundationagentsopenmanus) (Developing and iterating)
    * [mem0](#mem0aimem0) (Implementing long-term, persistent)
-   * *...and 132 more*
+   * *...and 133 more*
 
 * **AI Infrastructure**
    * [ollama](#ollamaollama) (Running various LLMs)
@@ -108,7 +108,7 @@
    * [Heimdall](#linuxserverheimdall) (Creating a unified)
    * [deej](#omrihareldeej) (Controlling application-specific volume)
    * [baserow](#baserowbaserow) (Building custom relational)
-   * *...and 6 more*
+   * *...and 7 more*
 
 * **Web Development**
    * [FreeDomain](#digitalplatdevfreedomain) (Launching a personal)
@@ -633,6 +633,19 @@ This project is a 'Claude Code skill' designed to automate the process of findin
 - Auditing and reviewing personal credit card statements for recurring monthly charges
 - Automating the physical cancellation steps for identified unwanted subscriptions
 - Leveraging LLMs (Claude) for guided financial management tasks based on transaction data
+
+---
+
+### [athola/night-market-flow](https://github.com/athola/night-market-flow)
+
+⭐ 362 | 🔤 Python, Claude Code, Bash | 📅 2026-12-23
+
+A modular plugin marketplace and workflow suite designed specifically for Claude Code. It extends Claude Code sessions with specialized skills, commands, and autonomous agents for test-driven development, git operations, spec-driven workflows, and code review.
+
+**Use Cases:**
+- Enforcing test-driven development hooks and spec-driven workflows in Claude Code
+- Automating git branch management, PR creation, and code review processes
+- Orchestrating multi-agent tasks and multi-LLM delegation within terminal development environments
 
 ---
 
@@ -4117,6 +4130,19 @@ deej is an open-source hardware volume mixer that connects physical sliders to a
 - Controlling application-specific volume levels (like Discord, Spotify, and games) with physical sliders
 - Building a custom, budget-friendly DIY USB hardware audio mixer
 - Managing PC audio levels on Windows and Linux without minimizing full-screen applications
+
+---
+
+### [antraverse/Antra](https://github.com/antraverse/Antra)
+
+⭐ 2,660 | 🔤 Go | 📅 2026-12-23
+
+Antra is a desktop application that downloads and organizes music from streaming links across platforms like Spotify, Apple Music, Tidal, and Deezer into a local library. It fetches lossless audio copies (FLAC, ALAC, Dolby Atmos), embeds rich metadata, and formats files for local audio players or servers like Jellyfin and Navidrome.
+
+**Use Cases:**
+- Building an offline, high-resolution music library from streaming platform links
+- Populating self-hosted music servers like Navidrome or Jellyfin with organized and tagged audio files
+- Archiving streaming playlists and albums in lossless formats such as FLAC and ALAC
 
 ---
 

@@ -6349,5 +6349,43 @@
       "React",
       "TypeScript"
     ]
+  },
+  "antraverse/Antra": {
+    "name": "antraverse/Antra",
+    "url": "https://github.com/antraverse/Antra",
+    "stars": 2660,
+    "language": "Go",
+    "starred_date": "2026-12-23",
+    "main_category": "Self-Hosted Apps",
+    "subcategory": "Media Tools",
+    "summary": "Antra is a desktop application that downloads and organizes music from streaming links across platforms like Spotify, Apple Music, Tidal, and Deezer into a local library. It fetches lossless audio copies (FLAC, ALAC, Dolby Atmos), embeds rich metadata, and formats files for local audio players or servers like Jellyfin and Navidrome.",
+    "use_cases": [
+      "Building an offline, high-resolution music library from streaming platform links",
+      "Populating self-hosted music servers like Navidrome or Jellyfin with organized and tagged audio files",
+      "Archiving streaming playlists and albums in lossless formats such as FLAC and ALAC"
+    ],
+    "tech_stack": [
+      "Go"
+    ]
+  },
+  "athola/night-market-flow": {
+    "name": "athola/night-market-flow",
+    "url": "https://github.com/athola/night-market-flow",
+    "stars": 362,
+    "language": "Python",
+    "starred_date": "2026-12-23",
+    "main_category": "AI Agents & Assistants",
+    "subcategory": "Claude Ecosystem",
+    "summary": "A modular plugin marketplace and workflow suite designed specifically for Claude Code. It extends Claude Code sessions with specialized skills, commands, and autonomous agents for test-driven development, git operations, spec-driven workflows, and code review.",
+    "use_cases": [
+      "Enforcing test-driven development hooks and spec-driven workflows in Claude Code",
+      "Automating git branch management, PR creation, and code review processes",
+      "Orchestrating multi-agent tasks and multi-LLM delegation within terminal development environments"
+    ],
+    "tech_stack": [
+      "Python",
+      "Claude Code",
+      "Bash"
+    ]
   }
 }
